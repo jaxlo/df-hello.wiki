@@ -184,11 +184,12 @@ Now we can run it and check for errors
 $ python manage.py runserver
 ```
 
-And go to a browser and go to ``localhost:8000``
+And open browser and go to ``localhost:8000``
 
 Now you should see the default Django page.
 
 ![Default page](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmiro.medium.com%2Fmax%2F4340%2F1*nBBQDf475FO6GaEeVsVcpw.png&f=1&nofb=1)
+We will disable this page later on but but for right now, it is a good way to check that the server is running correctly.
 
 ## Cleaning up
 To stop running Django locally, enter ^c (CTRL + c) in the terminal.
