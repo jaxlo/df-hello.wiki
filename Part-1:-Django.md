@@ -88,6 +88,7 @@ REST_FRAMEWORK = {
 }
 ```
 
+Then, add this file to the ``paginatedApi`` directory.
 urls.py
 ```
 from django.contrib import admin
@@ -131,7 +132,7 @@ class paginatedApiSerializers(serializers.ModelSerializer):
         fields = '__all__'
 ```
 
-Now we need to setup ``views.py``.
+Now we need to edit ``views.py``.
 
 views.py
 ```
@@ -164,6 +165,8 @@ class paginatedApiView(generics.ListCreateAPIView):
         return Response(serializer.errors, status=400)
 ```
 
+## Migrations and testing
+
 Not the paginated rest api is complete. Let's run migrations. This is a Django thing that applies changes in our models to the database automatically. This tutorial uses SQLite for now but we will eventually switch to an SQL server.
 
 Create migrations
@@ -176,6 +179,11 @@ Apply changes
 $ python manage.py migrate
 ```
 
+Now we can run it and check for errors
+``
+$ python manage.py runserver
+``
+
 ## Cleaning up
 
 We only need to exit our virtual environment.
@@ -186,12 +194,3 @@ $ deactivate
 Congrats! We just build a large portion of the backed for our website!
 
 And we can close this Python project for now. Flutter is up next!
-
-
-
-
-
-
-
-
-
