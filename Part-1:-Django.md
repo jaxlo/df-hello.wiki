@@ -34,7 +34,7 @@ Windows: (Replace the path on the left with yours)
 ### Installing Django
 Windows and Linux:
 ```
-$ pip install django
+$ pip install django djangorestframework
 ```
 
 ## Create the Django project
