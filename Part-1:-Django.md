@@ -1,0 +1,1 @@
+Django: the web framework for perfectionists with deadlines. From the [Django website](https://www.djangoproject.com/)
