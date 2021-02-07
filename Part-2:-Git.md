@@ -1,0 +1,3 @@
+# Git: Open Source Version Control Software
+
+Git offers a way to quickly edit and sync code from multiple programmers working at the same time. I recommend reading a quick article from the [Free Code Camp](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/) to get a basic understanding. You don't need to do the activities in the article as we will be turning this project into a repository here.
