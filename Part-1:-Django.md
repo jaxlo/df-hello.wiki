@@ -37,28 +37,155 @@ Windows and Linux:
 $ pip install django
 ```
 
-I am going to stop writing the tutorial here and see if this is the correct route to go.
-
 ## Create the Django project
+We are now going to build a REST framework. This portion is based on a [Medium](https://chetanverma1.medium.com/working-with-paginated-rest-api-flutter-and-django-75c2be1c55d1) tutorial
 
-Windows and Linux: (TODO: double check)
+Windows and Linux:
 ```
 $ django-admin startproject Api .
 $ python manage.py startapp paginatedApi
 ```
 
-I'm trying this tut
-https://chetanverma1.medium.com/working-with-paginated-rest-api-flutter-and-django-75c2be1c55d1
+Your directory structure should look like this:
+```
+(venv) jax@ltp ~/K/P/M/Tutorial> tree -L 2
+.
+├── Api
+│   ├── asgi.py
+│   ├── __init__.py
+│   ├── __pycache__
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── manage.py
+├── paginatedApi
+│   ├── admin.py
+│   ├── apps.py
+│   ├── __init__.py
+│   ├── migrations
+│   ├── models.py
+│   ├── tests.py
+│   └── views.py
+└── venv
+```
+This is the cool thing about Django. It does most of the work for you. I have a background in Flask and if we used that, we would need to make all of these files ourselves.
+
+## Django configuration
+Now we just need to configure Django in a way that works for Flutter.
+
+Put this code inside the matching areas in these files.
+
+settings.py
+```
+INSTALLED_APPS = [
+     ...
+    'rest_framework',
+    'paginatedApi'
+]
+REST_FRAMEWORK = {
+    'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.LimitOffsetPagination',
+    'PAGE_SIZE': 100
+}
+```
+
+urls.py
+```
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('paginatedApi/', include('paginatedApi.urls')),
+]
+```
+
+## Pagination
+Pagination is when you split data up across multiple pages or requests to the server. One of the ways we will use it is in searches. A user might search for all internships with the "programming" keyword and might get hundreds of matches in the database. We obviously don't want to send all of this data at once so we might just send the first 10 results. Then load 10 more results when the user gets to the bottom of the current results.
+
+So let's configure it.
+
+models.py
+```
+from django.db import models
+
+# Create your models here.
+class paginatedApiModel(models.Model):
+    title = models.CharField(max_length=255,null=False,blank=False)
+    subTitle = models.CharField(max_length=255,null=False,blank=False)
+
+    def __str__(self):
+        return self.title
+```
+
+Next, we need to define a new file called ``serializers.py`` under the ``paginatedApi`` directory.
+
+serializers.py
+```
+from rest_framework import serializers
+from .models import paginatedApiModel
 
 
-Then upload to GitHub? Or make that the next chapter. And just put everything in separate folders?
+class paginatedApiSerializers(serializers.ModelSerializer):
+    class Meta:
+        model = paginatedApiModel
+        fields = '__all__'
+```
+
+Now we need to setup ``views.py``.
+
+views.py
+```
+from django.core.exceptions import ObjectDoesNotExist
+from rest_framework import generics
+from rest_framework.pagination import PageNumberPagination
+from rest_framework.response import Response
+from .serializers import paginatedApiSerializers
+from .models import paginatedApiModel
+
+# Even though we've defined pagination class globally, we can still modify our pagination class by adding this:
+class StandardResultsSetPagination(PageNumberPagination):
+    page_size = 20
+    page_size_query_param = 'page_size'
+    max_page_size = 100
 
 
+class paginatedApiView(generics.ListCreateAPIView):
+    queryset = paginatedApiModel.objects.order_by("pk")
+    serializer_class = paginatedApiSerializers
+    # Defining pagination_class paramter with the class we just created
+    pagination_class = StandardResultsSetPagination
 
+    @staticmethod
+    def post(request):
+        serializer = paginatedApiSerializers(data=request.data)
+        if serializer.is_valid():
+            serializer.save()
+            return Response({"msg": "data Added"}, status=200)
+        return Response(serializer.errors, status=400)
+```
 
+Not the paginated rest api is complete. Let's run migrations. This is a Django thing that applies changes in our models to the database automatically. This tutorial uses SQLite for now but we will eventually switch to an SQL server.
 
+Create migrations
+```
+$ python manage.py makemigrations
+```
 
+Apply changes
+```
+$ python manage.py migrate
+```
 
+## Cleaning up
+
+We only need to exit our virtual environment.
+```
+$ deactivate
+```
+
+Congrats! We just build a large portion of the backed for our website!
+
+And we can close this Python project for now. Flutter is up next!
 
 
 
