@@ -8,8 +8,8 @@ Setting up Django is based on this [Djangogirls](https://tutorial.djangogirls.or
 Somehow these commands are the same on Windows and Linux. Cool.
 This makes a directory, and changed the current directory to be the folder that was just created.
 ```
-> mkdir dfhello
-> cd dfhello
+$ mkdir dfhello
+$ cd dfhello
 ```
 
 ### Virtual environments
@@ -17,7 +17,7 @@ We need to create a virtual environment. This is a separate version of all of yo
 
 Windows and Linux:
 ```
-> python3 -m venv venv
+$ python3 -m venv venv
 ```
 
 ### Start your virtual environment
@@ -31,10 +31,22 @@ Windows: (Replace the path on the left with yours)
 > C:\Users\Name\dfhello> venv\Scripts\activate
 ```
 
+### Installing Django
+Windows and Linux:
+```
+$ pip install django
+```
 
+I am going to stop writing the tutorial here and see if this is the correct route to go.
 
+## Create the Django project
+```
+$ django-admin startproject Api
+$ python manage.py startapp paginatedApi
+```
 
-
+I'm trying this tut
+https://chetanverma1.medium.com/working-with-paginated-rest-api-flutter-and-django-75c2be1c55d1
 
 
 
