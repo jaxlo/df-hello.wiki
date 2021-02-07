@@ -180,9 +180,9 @@ $ python manage.py migrate
 ```
 
 Now we can run it and check for errors
-``
+```
 $ python manage.py runserver
-``
+```
 
 ## Cleaning up
 
