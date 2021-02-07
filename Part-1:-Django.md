@@ -184,13 +184,20 @@ Now we can run it and check for errors
 $ python manage.py runserver
 ```
 
-## Cleaning up
+And go to a browser and go to ``localhost:8000``
 
-We only need to exit our virtual environment.
+Now you should see the default Django page.
+
+![Default page](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmiro.medium.com%2Fmax%2F4340%2F1*nBBQDf475FO6GaEeVsVcpw.png&f=1&nofb=1)
+
+## Cleaning up
+To stop running Django locally, enter ^c (CTRL + c) in the terminal.
+
+And exit the virtual environment.
 ```
 $ deactivate
 ```
 
 Congrats! We just build a large portion of the backed for our website!
 
-And we can close this Python project for now. Flutter is up next!
+And we can close this Python project for now. Now we are going to look at Git and put the code on GitHub.
