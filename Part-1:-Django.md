@@ -43,8 +43,7 @@ I am going to stop writing the tutorial here and see if this is the correct rout
 
 Windows and Linux: (TODO: double check)
 ```
-$ django-admin startproject Api
-$ cd Api
+$ django-admin startproject Api .
 $ python manage.py startapp paginatedApi
 ```
 
