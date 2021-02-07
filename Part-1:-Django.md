@@ -50,12 +50,8 @@ $ python manage.py startapp paginatedApi
 I'm trying this tut
 https://chetanverma1.medium.com/working-with-paginated-rest-api-flutter-and-django-75c2be1c55d1
 
-I wonder if this will work
 
-<script src="https://gist.github.com/chetan-cv/5c0943dc90fb1c28f212405c2863d738.js"></script>
-
-
-
+Then upload to GitHub? Or make that the next chapter. And just put everything in separate folders?
 
 
 
