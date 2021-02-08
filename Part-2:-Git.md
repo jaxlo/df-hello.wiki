@@ -26,6 +26,51 @@ Create a new repo under your account and make sure there is no readme, .gitignor
 ## Pushing the Django code
 In the terminal, navigate to to the ``df-hello`` folder. This is the root of our project.
 
+It's a good practice to include a ``readme.md`` and ``.gitignore`` to a git repository.
+
+The readme is just there to tell people what the project is and other applicable details. We are just going to create a simple one.
+
+readme.md:
+```
+# df-hello
+A tutorial on how to create a Django Flutter hello world stack
+
+```
+This is a markdown file and can be created like a text file. Just change the file extention to ``.md`` so it is recodnised and renderd correctly.
+
+.gitignore
+```
+# Byte-compiled
+__pycache__/
+
+# Environments
+venv/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+```
+A ``.gitignore`` is a file that tells git to ignore files and folders. We included ``__pycache__`` and ``venv`` because these are files specific to our computer. You can find more about that [here](https://www.freecodecamp.org/news/gitignore-what-is-it-and-how-to-add-to-repo/)
+
+Now we can make this a git repository.(If you ware on windows, you should be able to right click and open a git terminal)
+```
+$ git init
+```
+
+This just created a local repository. Now we can just upload it to GitHub.
+```
+
+```
+
+
+
+
+
+
+
+
 
 
 
