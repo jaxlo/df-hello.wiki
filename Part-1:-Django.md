@@ -8,8 +8,14 @@ Setting up Django is based on this [Djangogirls](https://tutorial.djangogirls.or
 Somehow these commands are the same on Windows and Linux. Cool.
 This makes a directory, and changed the current directory to be the folder that was just created.
 ```
-$ mkdir dfhello
-$ cd dfhello
+$ mkdir df-hello
+$ cd df-hello
+```
+
+We are currently in the root directory of our project. Now, let's make a place for the Django code. And move into it
+```
+$ mkdir django
+$ cd django
 ```
 
 ### Virtual environments
@@ -28,7 +34,7 @@ $ source venv/bin/activate
 
 Windows: (Replace the path on the left with yours)
 ```
-> C:\Users\Name\dfhello> venv\Scripts\activate
+> C:\Users\Name\df-hello\django> venv\Scripts\activate
 ```
 
 ### Installing Django
@@ -48,25 +54,28 @@ $ python manage.py startapp paginatedApi
 
 Your directory structure should look like this:
 ```
-(venv) jax@ltp ~/K/P/M/Tutorial> tree -L 2
-.
-├── Api
-│   ├── asgi.py
-│   ├── __init__.py
-│   ├── __pycache__
-│   ├── settings.py
-│   ├── urls.py
-│   └── wsgi.py
-├── manage.py
-├── paginatedApi
-│   ├── admin.py
-│   ├── apps.py
-│   ├── __init__.py
-│   ├── migrations
-│   ├── models.py
-│   ├── tests.py
-│   └── views.py
-└── venv
+df-hello
+├── django
+│   ├── Api
+│   │   ├── asgi.py
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   └── wsgi.py
+│   ├── db.sqlite3
+│   ├── manage.py
+│   ├── paginatedApi
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── __init__.py
+│   │   ├── migrations
+│   │   ├── models.py
+│   │   ├── __pycache__
+│   │   ├── tests.py
+│   │   └── views.py
+│   └── venv
+└── flutter
 ```
 This is the cool thing about Django. It does most of the work for you. I have a background in Flask and if we used that, we would need to make all of these files ourselves.
 
