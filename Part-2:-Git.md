@@ -19,9 +19,12 @@ Here is a good tutorial if you are on Windows:
 ## Uploading the project to GitHub
 First, we need to create a repository. Login to Github and press the ``+`` in the top right hand corner. And select ``New repository``
 
-[New personal public repo without a readme]()
-Add an image as an issue. Then link it here.
+Create a new repo under your account and make sure there is no readme, .gitignore or anything else. We are going to push our code here and we don't want any conflicts.
 
+![New personal public repo without a readme](TODO!!!)
+
+## Pushing the Django code
+In the terminal, navigate to to the ``df-hello`` folder. This is the root of our project.
 
 
 
