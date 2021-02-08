@@ -17,6 +17,12 @@ We are currently in the root directory of our project. Now, let's make a place f
 $ mkdir django
 $ cd django
 ```
+The current directory structure should look like this:
+```
+df-hello
+├── django (You are currently here)
+└── flutter
+```
 
 ### Virtual environments
 We need to create a virtual environment. This is a separate version of all of your Python packages and is standard practice when deploying Python code.
