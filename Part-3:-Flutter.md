@@ -1,4 +1,4 @@
-# It's time to tie everything together with Flutter
+# Getting into the thick of it: Flutter
 ## Installation
 It looks like most of the team will be using [Android Studio](https://developer.android.com/studio) so this is the recommended setup.
 
@@ -8,9 +8,19 @@ Oh boy. This took me a couple days to get working. It really depends on your dis
 The [official installation guide](https://flutter.dev/docs/get-started/install/linux) is a good place to start.
 
 ### Windows install
-You can follow the official Documentation: [flutter.dev/docs/get-started/install/windows](flutter.dev/docs/get-started/install/windows)
+You can follow the [Official Documentation](https://flutter.dev/docs/get-started/install/windows)
 
 Or use this [video](https://www.youtube.com/watch?v=T9LdScRVhv8) (just stop at the 4 min mark because they shift to developing for android.)
+
+## Verifying the installation with ``flutter doctor``
+```
+Doctor summary (to see all details, run flutter doctor -v):
+[✓] Flutter (Channel master, 1.26.0-18.0.pre.212, on Linux, locale en_US.utf8)
+[✓] Android toolchain - develop for Android devices (Android SDK version 30.0.3)
+[√] Android Studio (version 4.1.0)
+[✓] Connected device (1 available)
+```
+Just make sure all the boxes are checked and you are good to go!
 
 ## Building a flutter web application
 aaaahhhhh
