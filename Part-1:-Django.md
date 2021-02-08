@@ -203,7 +203,8 @@ And open browser and go to ``localhost:8000``
 
 Now you should see the default Django page.
 
-![Default page](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmiro.medium.com%2Fmax%2F4340%2F1*nBBQDf475FO6GaEeVsVcpw.png&f=1&nofb=1)
+![django_default_page](https://user-images.githubusercontent.com/14351490/107168310-77183800-6978-11eb-84f2-cf9c409f79e4.png)
+
 We will disable this page later on but but for right now, it is a good way to check that the server is running correctly.
 
 ## Cleaning up
