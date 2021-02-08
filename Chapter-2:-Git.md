@@ -19,11 +19,11 @@ Here is a good tutorial if you are on Windows:
 ## Uploading the project to GitHub
 First, we need to create a repository. Login to Github and press the ``+`` in the top right hand corner. And select ``New repository``
 
-Create a new repo under your account and make sure there is no readme, .gitignore or anything else. We are going to push our code here and we don't want any conflicts.
+Create a new repo under your account and make sure the boxes for ``readme.md``, ``.gitignore`` or anything else are left unchecked. We are going to push our code here and it would be nice to avoid conflicts.
 
-![New personal public repo without a readme](TODO!!!)
+![github_new_repo](https://user-images.githubusercontent.com/14351490/107168291-6f589380-6978-11eb-9fb0-71f90025eb08.png)
 
-## Pushing the Django code
+## Preparing to push to GitHub
 In the terminal, navigate to to the ``df-hello`` folder. This is the root of our project.
 
 It's a good practice to include a ``readme.md`` and ``.gitignore`` to a git repository.
@@ -54,34 +54,32 @@ db.sqlite3-journal
 ```
 A ``.gitignore`` is a file that tells git to ignore files and folders. We included ``__pycache__`` and ``venv`` because these are files specific to our computer. You can find more about that [here](https://www.freecodecamp.org/news/gitignore-what-is-it-and-how-to-add-to-repo/)
 
-Now we can make this a git repository.(If you ware on windows, you should be able to right click and open a git terminal)
+## Pushing the Django code
+Now we can make this a git repository. (If you ware on windows, you should be able to right click and open a git terminal)
 ```
 $ git init
 ```
 
-This just created a local repository. Now we can just upload it to GitHub.
+This just created a local repository. Now we need to add all of the files and folders we created. The ``.`` is everything that is not in the ``.gitignore``
+```
+$ git add .
 ```
 
+Commit changes with a message. Commit messages are important as they tell what has been built/changes. ``-m`` tells git that the string following it is a message.
+```
+$ git commit -m "Initial commit. Django completed"
 ```
 
+Now we need to tell git where our GitHub repository is. (Replace LT277 with your GitHub username)
+```
+$ git remote add origin git@github.com:LT277/df-hello.git
+```
 
+Now, we can finally push our code. (You will have to login if you do not have ssh keys setup)
+```
+$ git push origin main
+```
 
+And now you can see your files on github.com! Git may be daunting at first but it is a very powerful tool for software development. You can read some of the [documentation](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) here if you are interested in how we will likely use it.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Now we can finally get started on the front end! Let's go learn Flutter!
