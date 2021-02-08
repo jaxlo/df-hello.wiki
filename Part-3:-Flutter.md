@@ -17,7 +17,7 @@ Or use this [video](https://www.youtube.com/watch?v=T9LdScRVhv8) (just stop at t
 Doctor summary (to see all details, run flutter doctor -v):
 [✓] Flutter (Channel master, 1.26.0-18.0.pre.212, on Linux, locale en_US.utf8)
 [✓] Android toolchain - develop for Android devices (Android SDK version 30.0.3)
-[√] Android Studio (version 4.1.0)
+[✓] Android Studio (version 4.1.0)
 [✓] Connected device (1 available)
 ```
 Just make sure all the boxes are checked and you are good to go!
