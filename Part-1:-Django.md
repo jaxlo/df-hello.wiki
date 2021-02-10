@@ -20,8 +20,7 @@ $ cd django
 The current directory structure should look like this:
 ```
 df-hello
-├── django (You are currently here)
-└── flutter
+└── django (You are currently here)
 ```
 
 ### Virtual environments
@@ -61,27 +60,27 @@ $ python manage.py startapp paginatedApi
 Your directory structure should look like this:
 ```
 df-hello
-├── django
-│   ├── Api
-│   │   ├── asgi.py
-│   │   ├── __init__.py
-│   │   ├── __pycache__
-│   │   ├── settings.py
-│   │   ├── urls.py
-│   │   └── wsgi.py
-│   ├── db.sqlite3
-│   ├── manage.py
-│   ├── paginatedApi
-│   │   ├── admin.py
-│   │   ├── apps.py
-│   │   ├── __init__.py
-│   │   ├── migrations
-│   │   ├── models.py
-│   │   ├── __pycache__
-│   │   ├── tests.py
-│   │   └── views.py
-│   └── venv
-└── flutter
+└── django
+    ├── Api
+    │   ├── asgi.py
+    │   ├── __init__.py
+    │   ├── __pycache__
+    │   ├── settings.py
+    │   ├── urls.py
+    │   └── wsgi.py
+    ├── db.sqlite3
+    ├── manage.py
+    ├── paginatedApi
+    │   ├── admin.py
+    │   ├── apps.py
+    │   ├── __init__.py
+    │   ├── migrations
+    │   ├── models.py
+    │   ├── __pycache__
+    │   ├── tests.py
+    │   └── views.py
+    └── venv
+
 ```
 This is the cool thing about Django. It does most of the work for you. I have a background in Flask and if we used that, we would need to make all of these files ourselves.
 
